@@ -15,6 +15,11 @@ Install-SitecoreConfiguration @certParams -Verbose
 ```
 The output from the execution of _xconnect-createcert.json_ is the following:
 
+<img src="https://s3.eu-central-1.amazonaws.com/lets-share.senktas.net/images/GitHub/certificates.jpg" width="400">
+
+![Certificate Storage](https://s3.eu-central-1.amazonaws.com/lets-share.senktas.net/images/GitHub/certificates1.jpg)
+![Certificate Storage](https://s3.eu-central-1.amazonaws.com/lets-share.senktas.net/images/GitHub/certificates2.jpg)
+
 ## Export the certificate to PFX file
 What if you want to export the certificate to PFX format?
 You can put this code somewhere between certificate generation and certificate usage:
