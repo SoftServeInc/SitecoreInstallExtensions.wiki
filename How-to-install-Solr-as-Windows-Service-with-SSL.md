@@ -9,7 +9,8 @@ You can perform all these steps manually, or use SIF and SIX to automate the pro
 
 In repository is ready to use configuration file [solr.json](https://github.com/SoftServeInc/SitecoreInstallExtensions/blob/master/Configuration/Solr.json)
 
-This configuration file assumes that Solr package is downloaded.
+This configuration file assumes that Solr and JRE packages are downloaded to a local environment.
+
 If you want to make download a part of the installation process you should set parameter UseLocalFiles to $false.
 In _Solr.json_ file there are two tasks 'DownloadJRE' and 'DownloadSolr' responsible for download Solr and JRE package from the internet.
 
