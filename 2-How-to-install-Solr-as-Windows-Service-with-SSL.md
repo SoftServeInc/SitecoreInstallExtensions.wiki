@@ -33,6 +33,8 @@ $installSolr =@{
     CertStoreLocation = "Cert:\LocalMachine\My"
     Property = "Subject"
     Value = "CN=solr.local"
+    # Uncomment this for download files
+    #UseLocalFiles = $false
 }
 
 Install-SitecoreConfiguration @installSolr -Verbose
