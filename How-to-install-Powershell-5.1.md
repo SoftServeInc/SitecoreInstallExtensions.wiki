@@ -5,7 +5,7 @@ For sure for Windows Server 2012R2 or Windows 8.1 you have to install a new vers
 
 > Notice that after PowerShell installation your server or computer will be restarted.
 
-> PowerShell version used in this example is dedicated for Windows 8.1 and Windows Server 2012R2
+> PowerShell package used in this example is dedicated to Windows 8.1 and Windows Server 2012R2
 
 ```PowerShell
 # Check powershell version (SIF required powershell 5.1)
