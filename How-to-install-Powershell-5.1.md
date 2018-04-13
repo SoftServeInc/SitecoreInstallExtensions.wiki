@@ -1,8 +1,11 @@
-Sitecore Install Framework requires [PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=54616) 5.1
+Sitecore Install Framework requires [PowerShell](https://www.microsoft.com/en-us/download/details.aspx?id=54616) 5.1.
+
 If your target operating system is Windows 10 or Windows Server 2016 than probably PowerShell 5.1 is already installed.
 For sure for Windows Server 2012R2 or Windows 8.1 you have to install a new version of Powershell.
 
 > Notice that after PowerShell installation your server or computer will be restarted.
+
+> PowerShell version used in this example is dedicated for Windows 8.1 and Windows Server 2012R2
 
 ```PowerShell
 # Check powershell version (SIF required powershell 5.1)
@@ -16,3 +19,4 @@ if( -not ($PSVersionTable.PSVersion.Major -ge 5 -and $PSVersionTable.PSVersion.M
     Start-Process -FilePath wusa.exe -Wait -ArgumentList "$destination /quiet"
 }
 ```
+
