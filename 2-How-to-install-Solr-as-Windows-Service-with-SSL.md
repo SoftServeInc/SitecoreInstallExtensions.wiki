@@ -1,4 +1,5 @@
 Solr installation is a quite easy task:
+* Download and install the proper version of JRE
 * Download proper version of Solr
 * Unzip Solr package
 * Generate SSL certificate 
