@@ -18,29 +18,18 @@ If you want to make download a part of the installation process you should set p
 In _Solr.json_ file there are two tasks 'DownloadJRE' and 'DownloadSolr' responsible for download Solr and JRE package from the internet.
 
 ```PowerShell
-$folderRoot = Split-Path -Path $MyInvocation.MyCommand.Source -Parent
-
-# Generate and install SSL certificate for Solr 
-$certParams = @{    
-    Path = "$folderRoot\xconnect-createcert.json" 
-    CertificateName = "solr.local" 
-} 
-Install-SitecoreConfiguration @certParams -Verbose 
-
-#region "Install Solr with SSL"
 $installSolr =@{
-    Path = "$folderRoot\Solr.json"   
-    LocalStorage = "$folderRoot\Storage"
+    Path = "$PSScriptRoot\Solr.json"   
+    LocalStorage = "$PSScriptRoot\Storage"
     CertPassword = "secret"
     CertStoreLocation = "Cert:\LocalMachine\My"
+    CertificateName = "solr.local"
+    
     Property = "Subject"
     Value = "CN=solr.local"
-    # Uncomment this for download files
-    #UseLocalFiles = $false
+  
+    UseLocalFiles = $false
 }
 
 Install-SitecoreConfiguration @installSolr -Verbose
-#endregion
 ```
-
-TODO: Merge certificate generation with solr.json
