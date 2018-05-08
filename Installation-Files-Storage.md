@@ -14,7 +14,7 @@ You can imagine downloading files from https://dev.sitecore.net/Downloads.aspx i
 That's why we decide to add support for a _common storage_ as installation files repository. It can be a local server, Azure Storage or AWS S3 Service. 
 
 In this example, I will use Azure Storage and _Sitecore Install Azure_ module. [How to create an Azure Storage is described in my post](http://lets-share.senktas.net/2017/09/sitecore-on-azure-storagepreparation.html).
-All examples in this repository follow the following structure - in the storage we have four containers:
+All examples in this repository follow the following structure - in the storage, we have four containers:
 * sitecore8
 * sitecore9
 * commerce
@@ -23,5 +23,5 @@ All examples in this repository follow the following structure - in the storage 
 
 How to create file list for download:
 ```Powershell
-dir | % { """9u1\\$_.Name""," }
+dir | % { """9u1\\$_""," }
 ```
