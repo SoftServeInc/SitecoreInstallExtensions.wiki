@@ -18,9 +18,12 @@ All examples in this repository follow the following structure - in the storage,
 * sitecore8
 * sitecore9
 * commerce
-* tools
+* tools - for prerequisites like Solr, Mongo, Url Rewrite, JRE, etc.
+* modules
 
-This short video shows the Azure Storage concept.
+This short video shows the Azure Storage concept. All Sitecore files are uploaded to our **private** storage. 
+If all files are in one central place we can create scripts to download all required files. This approach makes our installation process easy to automate, we need to create scripts once and use in each installation.
+
 [![Azure Storage overview](http://img.youtube.com/vi/lVljPFPV5Sc/0.jpg)](https://youtu.be/lVljPFPV5Sc)
 
 How to create file list for download:
