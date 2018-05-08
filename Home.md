@@ -10,7 +10,9 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.We
 
 Before Sitecore installation, we need to collect all files required for the installation process. You can download each time all data from the Sitecore download page or create storage where all the necessary files will be collected. 
 With SIX we decide to build central storage where we collect all files necessary for the Sitecore installation.
-
+We build our central storage base on Azure Storage, [you can read more here.](https://github.com/SoftServeInc/SitecoreInstallExtensions/wiki/Installation-Files-Storage)
+All SIX scripts base on assumption that all files required for installation are downloaded from Azure Storage.
+You can of course provide your own storage, and create own configuration to download files.
 
 ### Download Sitecore 9 install script
 Just copy&paste&execute the following script to download installation script.
