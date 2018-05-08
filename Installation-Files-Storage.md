@@ -26,7 +26,3 @@ If all files are in one central place we can create scripts to download all requ
 
 [![Azure Storage overview](http://img.youtube.com/vi/lVljPFPV5Sc/0.jpg)](https://youtu.be/lVljPFPV5Sc)
 
-How to create file list for download:
-```Powershell
-dir | % { """9u1\\$_""," }
-```
