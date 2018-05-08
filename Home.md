@@ -14,7 +14,7 @@ We build our central storage base on Azure Storage, [you can read more here.](ht
 All SIX scripts base on assumption that all files required for installation are downloaded from Azure Storage.
 You can of course provide your own storage, and create own configuration to download files.
 
-### Download Sitecore 9 install script
+### Download Sitecore 9 installation script
 Just copy&paste&execute the following script to download installation script.
 
 ```Powershell
