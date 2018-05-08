@@ -19,7 +19,7 @@ Just copy&paste&execure the following script to download installation script.
 $installScriptUrl = "https://raw.githubusercontent.com/SoftServeInc/SitecoreInstallExtensions/master/install-sitecore9-xp0.ps1"
 $installRoot = "C:\SC9-install"
 
-md "$installRoot"
+md $installRoot
 cd $installRoot
 
 Invoke-WebRequest -Uri $installScriptUrl -OutFile "$installRoot\install-sitecore9-xp0.ps1"
