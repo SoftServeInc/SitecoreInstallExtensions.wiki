@@ -9,6 +9,6 @@ https://gist.github.com/kurokikaze/350fe1713591641b3b42
 
 3. Install Notepad++
 
-
+All above tasks in one file - [make-vm-friendly.ps1](https://github.com/SoftServeInc/SitecoreInstallExtensions/blob/master/make-vm-friendly.ps1)
 
 
