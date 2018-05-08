@@ -13,7 +13,7 @@ With SIX we decide to build central storage where we collect all files necessary
 
 
 ### Download Sitecore 9 install script
-Just copy&paste&execure the following script to download installation script.
+Just copy&paste&execute the following script to download installation script.
 
 ```Powershell
 $installScriptUrl = "https://raw.githubusercontent.com/SoftServeInc/SitecoreInstallExtensions/master/install-sitecore9-xp0.ps1"
