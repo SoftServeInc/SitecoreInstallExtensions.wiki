@@ -20,6 +20,8 @@ All examples in this repository follow the following structure - in the storage,
 * commerce
 * tools
 
+This short video shows the Azure Storage concept.
+[![Azure Storage overview](http://img.youtube.com/vi/lVljPFPV5Sc/0.jpg)](https://youtu.be/lVljPFPV5Sc)
 
 How to create file list for download:
 ```Powershell
