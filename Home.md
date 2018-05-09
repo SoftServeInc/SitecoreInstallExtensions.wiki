@@ -3,7 +3,8 @@ Sitecore Install Extensions (SIX) is a set of extensions modules for Sitecore In
 ### Install SIX and SIF.
 
 ```Powershell
-Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('http://bit.ly/installmodules'))
+Set-ExecutionPolicy Bypass -Scope Process -Force;
+iex ((New-Object System.Net.WebClient).DownloadString('http://bit.ly/installmodules'))
 ```
 
 ### Collect all required files for Sitecore 9 in one place
