@@ -13,13 +13,13 @@ Before Sitecore installation, we need to collect all files required for the inst
 With SIX we decide to build central storage where we collect all files necessary for the Sitecore installation.
 We build our central storage base on Azure Storage, [you can read more here.](https://github.com/SoftServeInc/SitecoreInstallExtensions/wiki/Installation-Files-Storage)
 All SIX scripts base on assumption that all files required for installation are downloaded from Azure Storage.
-You can of course provide your own storage, and create own configuration to download files.
+You can, of course, provide your own storage, and create own configuration to download files.
 
 ### Download Sitecore 9 installation script
 Just copy&paste&execute the following script to download installation script.
 
 ```Powershell
-$installScriptUrl = "https://raw.githubusercontent.com/SoftServeInc/SitecoreInstallExtensions/master/install-sitecore9-xp0.ps1"
+$installScriptUrl = "https://raw.githubusercontent.com/SoftServeInc/SitecoreInstallExtensions/master/sitecore9.xp0.azure.ps1"
 $installRoot = "C:\SC9-install"
 
 md $installRoot
