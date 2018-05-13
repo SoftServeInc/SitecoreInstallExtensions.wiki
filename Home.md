@@ -25,7 +25,7 @@ $installRoot = "C:\SC9-install"
 md $installRoot
 cd $installRoot
 
-Invoke-WebRequest -Uri $installScriptUrl -OutFile "$installRoot\install-sitecore9-xp0.ps1"
+Invoke-WebRequest -Uri $installScriptUrl -OutFile "$installRoot\sitecore9.xp0.azure.ps1"
 
 explorer $installRoot
 ```
