@@ -12,8 +12,22 @@ iex ((New-Object System.Net.WebClient).DownloadString('http://bit.ly/installmodu
 Before Sitecore installation, we need to collect all files required for the installation process. You can download each time all data from the Sitecore download page or create storage where all the necessary files will be collected. 
 With SIX we decide to build central storage where we collect all files necessary for the Sitecore installation.
 We build our central storage base on Azure Storage, [you can read more here.](https://github.com/SoftServeInc/SitecoreInstallExtensions/wiki/Installation-Files-Storage)
-All SIX scripts base on assumption that all files required for installation are downloaded from Azure Storage.
-You can, of course, provide your own storage, and create own configuration to download files.
+All SIX scripts base on the assumption that all files required for installation are downloaded from Azure Storage.
+You can, of course, provide your storage, and create own configuration to download files.
+
+| Prerequisites | Sitecore files |
+|---|---|
+|DacFramework(x64).msi|Sitecore 9.0.1 rev. 171219 (OnPrem)_single.scwdp.zip
+|jre-8u171-windows-x64.exe|Sitecore 9.0.1 rev. 171219 (OnPrem)_xp0xconnect.scwdp.zip
+|license.xml|sitecore-solr.json
+|NDP462-KB3151800-x86-x64-AllOS-ENU.exe|sitecore-XP0.json
+|packageinstaller.asmx|xconnect-createcert.json
+|rewrite_amd64_en-US.msi|xconnect-solr.json
+|solr-6.6.2.zip|xconnect-xp0.json
+|SQLSysClrTypes(x64).msi|
+|vc_redist.x64.exe|
+|WebDeploy_amd64_en-US.msi|
+|WebPlatformInstaller_amd64_en-US.msi|
 
 ### Download Sitecore 9 installation script
 Just copy&paste&execute the following script to download installation script.
@@ -31,3 +45,37 @@ explorer $installRoot
 ```
 
 ### Configure parameters
+
+Storage parameters:
+
+| Parameter | Example | Description |
+|---|---|---|
+| localStorage | $PSScriptRoot\Storage | local folder with all files required for installation |
+
+IIS parameters:
+
+| Parameter | Example | Description|
+|---|---|---|
+| prefix | sc9u1 | Prefix used for database name, website name and xconnect |
+|sitecoreSiteName|$prefix.local| Sitecore website name|
+|XConnectCollectionService |$prefix.xconnect| xConnect website name|
+
+SOLR parameters:
+
+| Parameter | Example | Description|
+|---|---|---|
+|SolrHost |solr.local| Host name for Solr instance |
+|SolrUrl |https://$SolrHost:8983/solr| A url to the Sorl host |
+|SolrRoot |C:\solr\solr-6.6.2| Path to golder where Solr will be installed | 
+|SolrService |PSSolrService| Name for a Windows service |
+
+MSSQL Server parameters:
+
+| Parameter | Example | Description|
+|---|---|---|
+|SqlServer |$env:computername or SQLServerName\SQLInstanceName"| SQL server name |
+|SqlAdminUser |||
+|SqlAdminPassword|||
+
+
+
