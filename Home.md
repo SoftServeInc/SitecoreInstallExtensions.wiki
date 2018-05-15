@@ -1,4 +1,9 @@
 Sitecore Install Extensions (SIX) is a set of extensions modules for Sitecore Install Framework and works in the same way.
+- [Install SIX and SIF.](#install-six-and-sif)
+- [Collect all required files for Sitecore 9 in one place](#collect-all-required-files-for-sitecore-9-in-one-place)
+- [Download Sitecore 9 installation script](#download-sitecore-9-installation-script)
+- [Configure parameters](#configure-parameters)
+
 
 ### Install SIX and SIF.
 
