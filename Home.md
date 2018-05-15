@@ -52,6 +52,13 @@ Storage parameters:
 |---|---|---|
 | localStorage | $PSScriptRoot\Storage | local folder with all files required for installation |
 
+Azure Storage parameters:
+| Parameter | Example | Description |
+|---|---|---|
+| SubscriptionName |  | Name of your Azure subscription |
+| ResourceGroupName |  | Name of Resource Group in Azure where storage is created|
+| StorageName |  | Azure Storage Name |
+
 IIS parameters:
 
 | Parameter | Example | Description|
