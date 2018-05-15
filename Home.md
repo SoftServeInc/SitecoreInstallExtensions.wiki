@@ -46,7 +46,9 @@ explorer $installRoot
 
 ### Configure parameters
 > If you don't use Azure Storage, skip Azure configuration and remove Download Artifacts from the script
+
 > If you install Sitecore on the workstation (not server) add in $serverParams array $Workstation = $true
+
 Storage parameters:
 
 | Parameter | Example | Description |
