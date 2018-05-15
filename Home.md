@@ -6,7 +6,7 @@ Sitecore Install Extensions (SIX) is a set of extensions modules for Sitecore In
 Set-ExecutionPolicy Bypass -Scope Process -Force;
 iex ((New-Object System.Net.WebClient).DownloadString('http://bit.ly/installmodules'))
 ```
-
+[The full content of install-modules.ps1 script](https://github.com/SoftServeInc/SitecoreInstallExtensions/blob/master/install-modules.ps1)
 ### Collect all required files for Sitecore 9 in one place
 
 Before Sitecore installation, we need to collect all files required for the installation process. You can download each time all data from the Sitecore download page or create storage where all the necessary files will be collected. 
