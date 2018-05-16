@@ -36,7 +36,6 @@ An example of InstallSitecorePackage task:
 ```JSON
 "InstallSXAPackage": {
     "Type": "InstallSitecorePackage",
-    "Skip": "True",
     "Params": {
         "HostName": "[parameter('SiteName')]",
         "PackagePath": "[joinpath(variable('Site.PackagesPath'),'Sitecore Experience Accelerator 1.6 rev. 180103 for 8.2.zip')]"
