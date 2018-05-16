@@ -12,7 +12,7 @@ Next, you need to write a simple JSON file to perform the following tasks:
 Assumptions:
 > File _packageinstaller.asmx_ shall be in _LocalStorage_ folder
 
-> Packages are copied to _Packages_ folder in App_Data
+> Sitecore packages are copied to _Packages_ folder in App_Data
 
 Note:
 > Remember Sitecore 8 and Sitecore 9 has a little differen folder structure.
