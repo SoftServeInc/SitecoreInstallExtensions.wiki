@@ -10,9 +10,9 @@ In the same package in `Modules\SitecoreUtilityTasks\SitecoreUtilityTasks.psm1` 
 * Invoke-InstallModuleTask registered as InstallModule
 * Invoke-InstallPackageTask registered as InstallPackage
 
-Module means Sitecore module zip file, package means Sitecore update package.
+> Module means Sitecore module zip file, package means Sitecore update package.
 
-The last element is a configuration JSON. Luckily example files are in the Commerce SIF package in folder Configuration\SitecoreUtilities.
+The last element is a configuration JSON. Luckily example files are in the Commerce SIF package in folder `Configuration\SitecoreUtilities`.
 * InstallModule.json
 * InstallPackage.json
 
