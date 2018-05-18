@@ -4,6 +4,8 @@ First, you have to go to [Sitecore Commerce page](https://dev.sitecore.net/Downl
 * InstallModules.aspx
 * InstallPackages.aspx
 
+![SiteUtilityPages Folder](SitecoreInstallExtensions/Documentation/Images/commerce-sif.jpg)
+
 The names are self-describing, and we have ready to use functionality for install Sitecore packages and updates.
 Files are the first required element; the next is SIF task that can use those files.
 In the same package in `Modules\SitecoreUtilityTasks\SitecoreUtilityTasks.psm1` there are two tasks:
