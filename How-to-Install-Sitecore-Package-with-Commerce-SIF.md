@@ -18,6 +18,29 @@ The last element is a configuration JSON. Luckily example files are in the Comme
 * InstallModule.json
 * InstallPackage.json
 
-Now is time to merge all blocks in on Powershell script. 
+Now is time to merge all blocks in on Powershell script and create a configuration file.
+From Sitecore Commerce SIF package we only need `SitecoreUtilityTasks.psm1` file and `SiteUtilityPages` folder, green one on image below.
+![Script settings](https://github.com/SoftServeInc/SitecoreInstallExtensions/blob/master/Documentation/Images/script-settings.jpg)
 
-!!! Soon :) !!!
+Next, we have to configure our tasks [configuration JSON](https://github.com/SoftServeInc/SitecoreInstallExtensions/blob/master/Configuration/install-packages-with-commerce.json). In configuration there are three tasks:
+* Copy SiteUtilityPages to the Sitecore root folder
+* Install Sitecore Powershell Module
+* Remove SiteUtilityPages
+
+```PowerShell
+Import-Module SitecoreInstallFramework
+
+$installModule = @{
+    "Path" = "$PSScriptRoot\\install-packages-with-commerce.json"
+    "ModuleFullPath" = "$PSScriptRoot\\Storage\\Sitecore PowerShell Extensions-4.7.2 for Sitecore 8.zip"
+    "BaseUrl" = "http://sc9u1.local/SiteUtilityPages"
+    "SiteName" = "sc9u1.local"
+    "SiteUtilitiesSrc" = "$PSScriptRoot\\SiteUtilityPages"
+}
+
+Install-SitecoreConfiguration @installModule
+```
+
+![Script execution results](https://github.com/SoftServeInc/SitecoreInstallExtensions/blob/master/Documentation/Images/script-execution-results.jpg)
+
+
