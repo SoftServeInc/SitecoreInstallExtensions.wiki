@@ -1,5 +1,3 @@
-### How to: Install Sitecore Package with SIX
-
 First, you need to download _packageinstaller.asmx_ from Git https://gist.github.com/mskutta/c9fe547ac03895f3b087
 > For Sitecore9 you have to modify the file and remove `ProxyDisabler` call
 
