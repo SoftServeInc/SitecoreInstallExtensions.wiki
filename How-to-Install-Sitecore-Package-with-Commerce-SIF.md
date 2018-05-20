@@ -1,5 +1,3 @@
-## How to: Install Sitecore Package with Commerce SIF
-
 [Here is described a simpler solution](https://github.com/SoftServeInc/SitecoreInstallExtensions/wiki/How-to-Install-Sitecore-Package-with-SIX), but maybe you can prefer a native Sitecore solution.
 
 ### Overview Commerce SIF package
