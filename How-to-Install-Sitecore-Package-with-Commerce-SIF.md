@@ -1,6 +1,8 @@
 ### How to: Install Sitecore Package with Commerce SIF
 
-First, you have to go to [Sitecore Commerce page](https://dev.sitecore.net/Downloads/Sitecore_Commerce/90/Sitecore_Experience_Commerce_90_Update1.aspx) and download big commerce package. This package contains among others, SIF package **SIF.Sitecore.Commerce.1.1.4.zip**. Inside the package is interesting folder `SiteUtilityPages` with:
+[Here is described a simpler solution](https://github.com/SoftServeInc/SitecoreInstallExtensions/wiki/How-to-Install-Sitecore-Package-with-SIX), but maybe you can prefer a native Sitecore solution.
+
+First, you have to go to [Siecore Commerce page](https://dev.sitecore.net/Downloads/Sitecore_Commerce/90/Sitecore_Experience_Commerce_90_Update1.aspx) and download big commerce package. This package contains among others, SIF package **SIF.Sitecore.Commerce.1.1.4.zip**. Inside the package is interesting folder `SiteUtilityPages` with:
 * InstallModules.aspx
 * InstallPackages.aspx
 
@@ -41,6 +43,7 @@ $installModule = @{
 Install-SitecoreConfiguration @installModule
 ```
 
+If you configure script properly, you should see an output similar to an example below.
 ![Script execution results](https://github.com/SoftServeInc/SitecoreInstallExtensions/blob/master/Documentation/Images/script-execution-results.jpg)
 
 
