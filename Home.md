@@ -82,7 +82,7 @@ SOLR parameters:
 |---|---|---|
 |SolrHost |solr.local| Host name for Solr instance |
 |SolrUrl |https://$SolrHost:8983/solr| A url to the Sorl host |
-|SolrRoot |C:\solr\solr-6.6.2| Path to golder where Solr will be installed | 
+|SolrRoot |C:\solr\solr-6.6.2| Path to folder where Solr will be installed | 
 |SolrService |PSSolrService| Name for a Windows service |
 
 MSSQL Server parameters:
