@@ -91,7 +91,7 @@ Where `Site.ConfigPath` is
 
 
 
-If you are wondering how to check it my patch file was applied properly; please use:
+If you are wondering how to check if patch file was applied properly; please use:
 HTTP:<host>/sitecore/admin/showconfig.aspx
 
 
