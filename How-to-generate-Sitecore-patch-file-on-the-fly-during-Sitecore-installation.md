@@ -5,8 +5,8 @@ For many reasons, we would like to overwrite Sitecore default settings. The best
 
 ## Create a patch file as a SIF task
 When we would like to create a patch file we need to pass only two parameters to Six-CreatePatchFile task:
-•	XmlPath – path to the patch file. 
-•	Comment – an optional parameter, we can use this parameter to add a comment to the patch file
+* XmlPath – path to the patch file. 
+* Comment – an optional parameter, we can use this parameter to add a comment to the patch file
 
 An example JSON configuration is shown below.
 
