@@ -39,12 +39,18 @@ Just copy&paste&execute the following script to download installation script.
 
 ```Powershell
 $installScriptUrl = "https://raw.githubusercontent.com/SoftServeInc/SitecoreInstallExtensions/master/sitecore9.xp0.azure.ps1"
+$commerceScriptUrl = "https://raw.githubusercontent.com/SoftServeInc/SitecoreInstallExtensions/master/sitecore9.commerce.azure.ps1"
+
+# modify local folder if you want
 $installRoot = "C:\SC9-install"
 
-md $installRoot
+md $installRoot -Force
 cd $installRoot
 
-Invoke-WebRequest -Uri $installScriptUrl -OutFile "$installRoot\sitecore9.xp0.azure.ps1"
+Invoke-WebRequest -Uri $installScriptUrl -OutFile "$installRoot\sitecore9.xp0.azure.ps1" 
+
+# Uncomment this it you want also install Sitecore Commerce 9
+#Invoke-WebRequest -Uri $commerceScriptUrl -OutFile "$installRoot\sitecore9.commerce.azure.ps1" 
 
 explorer $installRoot
 ```
