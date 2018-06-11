@@ -52,6 +52,10 @@ Invoke-WebRequest -Uri $installScriptUrl -OutFile "$installRoot\sitecore9.xp0.az
 # Uncomment this it you want also install Sitecore Commerce 9
 #Invoke-WebRequest -Uri $commerceScriptUrl -OutFile "$installRoot\sitecore9.commerce.azure.ps1" 
 
+# opens ps1 files in Powershell ISE
+$filenames = (ls *.ps1 | Select-Object -ExpandProperty Name)
+psedit -filenames $filenames
+
 explorer $installRoot
 ```
 
