@@ -64,6 +64,8 @@ explorer $installRoot
 
 > If you install Sitecore on the workstation (not server) add in $serverParams array $Workstation = $true
 
+> Use single quote for a password variable ''; [here is why.](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_quoting_rules?view=powershell-6).
+ 
 Storage parameters:
 
 | Parameter | Example | Description |
