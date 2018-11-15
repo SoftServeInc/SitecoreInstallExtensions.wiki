@@ -5,12 +5,13 @@ I want to prepare an environment for "[SIF][1] masterclass powered by [SIX][2]".
 ## Prerequisites ##
 To follow my example you need a Google Cloud Account. [You can create a free trial account with 300 USD credits.][3] 
 
-## Create a bucket ##
-I want to have a sample PowerShell scripts that I want to copy to each VM, and attendees can use them as a starting point for workshop tasks.
+## Create a bucket in Google Cloud Storage ##
+I want to have sample PowerShell scripts, and I want to copy them to each VM. Workshop attendees can use them as a starting point for workshop tasks.
 
-Because I decide to use a GCP, I will use [Cloud Storage][4] to prepare storage for sample PowerShell scripts. Cloud Storage gives me the additional benefit for free; each VM created in a Google Compute Engine will have read access to this bucket without any access configuration. [Detailed description how to create a bucket you can find in a GCP documentation.][5]
+Because I decide to use a GCP, I will use [Cloud Storage][4] to prepare storage for sample PowerShell scripts. Cloud Storage gives me the additional benefit for free; each VM created in a Google Compute Engine will have read access to this bucket without any access configuration. [Detailed description of how to create a bucket you can find in a GCP documentation.][5] 
+> Remember to create a bucket in the same region where you plan to create Virtual Machines
 
-## Configure project metadata ##
+## Configure Google Cloud Project metadata ##
 
 ## Prepare a VM with a startup script ##
 
