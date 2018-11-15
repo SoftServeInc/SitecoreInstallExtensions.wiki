@@ -1,6 +1,8 @@
 # Workshop preparation for SIF masterclass powered by SIX
 
-I want to prepare an environment for "[SIF][1] masterclass powered by [SIX][2]". As a platform for a workshop, I chose a Google Cloud Platform. (GCP) All attendees need a Virtual Machine with a Windows Server 2016 and MSSQL 2016 because we will learn how to install Sitecore 9.0.2, and next how to automate development environment setup with SIX and SIF modules.
+I want to prepare an environment for "[SIF][1] masterclass powered by [SIX][2]". As a platform for a workshop, I chose a Google Cloud Platform (GCP).
+
+All attendees need a Virtual Machine with a Windows Server 2016 and MSSQL 2016 because we will learn how to install Sitecore 9.0.2, and next how to automate development environment setup with SIX and SIF modules.
 
 ## Prerequisites ##
 To follow my example you need a Google Cloud Account. [You can create a free trial account with 300 USD credits.][3] 
