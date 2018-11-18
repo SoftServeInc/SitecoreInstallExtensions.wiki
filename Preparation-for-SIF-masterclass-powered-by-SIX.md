@@ -36,6 +36,8 @@ We know how to create metadata and how to read metadata values. Now is time to p
 
 ## Prepare a VM with a startup script ##
 
+
+
 ## Total costs ##
 Here will be an information how much infrastructure costs. 
 
