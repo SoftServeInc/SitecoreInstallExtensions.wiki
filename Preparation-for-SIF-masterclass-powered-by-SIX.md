@@ -36,7 +36,14 @@ We know how to create metadata and how to read metadata values. Now is time to p
 
 ## Prepare a VM with a startup script ##
 
+First I decide to create an instance template because each VM will be exactly the same. The additional benefit of instance template is that I just need to pass a template name as a parameter, instance name, and zone where VM will be created.
+Below is Cloud Shell example, how to create a VM base on instance template.
 
+```
+gcloud compute instances create workshop-1 --source-instance-template workshop-template-1 --zone europe-west3-b
+``` 
+
+I can pass more instance names and create as much instances as I want with one command.
 
 ## Total costs ##
 Here will be an information how much infrastructure costs. 
