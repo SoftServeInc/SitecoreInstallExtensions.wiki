@@ -1,7 +1,7 @@
 ## How to install Sitecore JSS module in an automated way ##
 
 Sitecore JSS is getting more and more popular. [On JSS site you can find information how to install JSS module manually.][1]
-This tutorial is about - how to automate JSS installation process with SIF and SIX modules.
+This tutorial is about - how to automate JSS installation process with SIF and SIX modules. This tutorial doesn't provide a script ready to use but explain step by step how to build SIF json file that at the end will prepare the environment to work with JSS.
 
 ### Define parameters ###
 For the installation process we have to define several parameters:
@@ -50,7 +50,7 @@ An example configuration to use in my example, this will download NodeJs install
 
 
 With this task, you can download files that are public on the Internet. 
->But, you are not able to use this task to download files from [Sitecore Downloads page][6], because you have to log in before download. This disadvantage was removed in SIF 2.0, and you can pass credentials as parameters.
+>But, you are not able to use this task to download files from [Sitecore Downloads page][6], because you have to log in before download. This disadvantage was removed in SIF 2.0, and you can pass credentials as parameters. **That's why I prefer Azure Storage approach with SAS access, and the same way to download all files**
 
 ### Install Node.JS ###
 Let's assume that Node.JS installer is located in the folder  _LocalStorage_. Node.JS installer is an MSI installer, and I need to use a _Exe_ task from a **SIX** module. The syntax for this task is shown below:
