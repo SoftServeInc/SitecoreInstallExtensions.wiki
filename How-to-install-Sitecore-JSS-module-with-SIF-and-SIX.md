@@ -25,7 +25,7 @@ I prefer Cloud Storage approach described in details [How to download files from
 
 For developers who don't want to use Azure Storage, there is a task _DownloadFile_ in SIF module. How to find a proper task? Go to [Sitecore Installation Framework Explorer][7] and for example enter Download in a search box. ![Search results][8]
 
-Then if you find a proper task, just copy an example configuration to your JSON file and provide a proper values for a name and parameters:
+Then if you find a proper task, just copy an example configuration to your JSON file and provide a proper value for a name and parameters:
 
 ```json
 "Task-Name": {
@@ -37,7 +37,7 @@ Then if you find a proper task, just copy an example configuration to your JSON 
 }
 ```
 
-An example configuration to use in my example, this will download NodeJs installator from NodeJs web page to my local storage.
+An example configuration to use in my example, this will download NodeJs installation from NodeJs web page to my local storage.
 ```json
 "Download-NodeJs": {
 	"Type": "DownloadFile",
@@ -154,7 +154,7 @@ There is the best practice to be sure that JSS works well, after installation. F
 ```
 > Note: Unfortunatelly you cannot use _HttpRequest_ task, for test purpose becasue PowerShell has an issue when the response has 5xx or 4xx status. This task will throw an exception, even status 400 is expected. 
 
-No worries, we are still able to verify JSS API, just after installation, with a regular PowerShell. Here as example code snippet to exacute after Install-SitecoreConfiguration.
+No worries, we are still able to verify JSS API, just after installation, with a regular PowerShell. Here as example code snippet to execute after Install-SitecoreConfiguration.
 
 ```Powershell
 try 
@@ -176,7 +176,7 @@ catch
 
 
 ### Next steps ###
-This article does not cover two steps:
+This article does not cover couple steps:
 * setting path to node.exe in the PATH variable
 * creating API KEY
 * script optimization
@@ -184,8 +184,8 @@ This article does not cover two steps:
 ## Where is the full script? ##
 This tutorial describes an example task that is a part of "Sitecore Installation Framework masterclass powered by SIX",  to show how we are trying to teach developers using both frameworks to elevate Sitecore installation experience and provide reusable code for all developers in the company.
 
-## Issues, questions, feedback ? ##
-If you find any issues, or want to ask a question - you can find me on Twitter @RobsonAutomator or on Sitecore Slack.
+## Issues, questions, feedback? ##
+If you find any issues or want to ask a question - you can find me on Twitter @RobsonAutomator or Sitecore Slack.
 
 
 [1]:https://jss.sitecore.net/docs/getting-started/jss-server-install
