@@ -182,7 +182,7 @@ This article does not cover couple steps:
 * script optimization
 
 ## Where is the full script? ##
-This tutorial describes an example task that is a part of "Sitecore Installation Framework masterclass powered by SIX",  to show how we are trying to teach developers using both frameworks to elevate Sitecore installation experience and provide reusable code for all developers in the company.
+This tutorial describes an example task that is a part of workshop "Sitecore Installation Framework masterclass powered by SIX". This an example to show how we are trying to teach developers using both frameworks to elevate Sitecore installation experience and provide reusable code for all developers in the company.
 
 ## Issues, questions, feedback? ##
 If you find any issues or want to ask a question - you can find me on Twitter @RobsonAutomator or Sitecore Slack.
