@@ -18,6 +18,17 @@ The installation process requires all parameters above. Now I describe optional 
 * _ToolsContainer_ - This is a name of Azure Storage container where I store all Sitecore prerequisites like for example a Node Js installer.
 * _ModulesContainer_ - This is a name of Azure Storage container where I store all Sitecore modules like JSS, SXA, SPE, EXM, etc. 
 
+### Define Variables ### 
+Regarding variables, I need information about physical path where my Sitecore site is installed, and base on these information build variables for website root and packages folder.
+
+```json
+  "Variables": {
+        "Site.PhysicalPath": "[webSitePath(parameter('SiteName'))]",
+        "Site.PackagesPath": "[joinpath(variable('Site.PhysicalPath'),'App_Data','Packages')]",
+        "Site.WebsiteFolder": "[joinpath(variable('Site.PhysicalPath'))]"
+    },
+```
+
 ### Download required files ###
 As described in JSS installation manual we need two files, Node.js installer, and Sitecore JSS package. You can download them manually to your local environment to the location _LocalStorage_. The _LocalStorage_ parameter is a source folder for installation files.
 
