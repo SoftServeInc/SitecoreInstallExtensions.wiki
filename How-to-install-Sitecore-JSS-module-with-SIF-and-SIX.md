@@ -11,7 +11,7 @@ For the installation process we have to define several parameters:
 * _JSS-Module_ - is a parameter that defines a Sitecore JSS package name
 * _SiteName_ - is a parameter that defines a Sitecore site name where the _JSS-Module_ will be installed
 
-The installation process requires all parameters above. Now I describe optional parameters for users who want to install JSS in an unattended way. During Sitecore installation, I'm using Azure Storage as a place where all required files are located. You can define this storage once and reuse it during all installations. There are a plenty benefits of this approach described in an article - ''.
+The installation process requires all parameters above. Now I describe optional parameters for users who want to install JSS in an unattended way. During Sitecore installation, I'm using Azure Storage as a place where all required files are located. You can define this storage once and reuse it during all installations. There are plenty of benefits of this approach described in an article - [How to download files from Azure Storage][4].
 
 * _StorageSas_ - "Azure Storage SAS token. [Read more.][2]
 * _StorageUrl_ - Azure Storage URL, ex. http://mystorageaccount.blob.core.windows.net"
