@@ -119,7 +119,9 @@ SIX implements a config function that provides a physical path to the Sitecore s
 }
 ```
 
-### Execute package post installation tasks ###
+### Execute package post-installation tasks ###
+>**Note: This step is not required for JSS package that will be released with Sitecore 9.1**
+
 This is step number 4 from [Server Components Installation][1] manual.
 >Add the following element to the bottom of the system.webServer/handlers >section of the Sitecore Web.config:
 >```
