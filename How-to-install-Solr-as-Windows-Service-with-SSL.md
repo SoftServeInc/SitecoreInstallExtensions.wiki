@@ -20,9 +20,11 @@ $workingDirectory = "C:\\scinstall"
 mkdir $workingDirectory -Force | Out-Null
 cd $workingDirectory
 
-$ScriptURL = "https://raw.githubusercontent.com/SoftServeInc/SitecoreInstallExtensions/master/solr.ps1"
+# Download Solr installation script from master branch
+$ScriptURL = "http://bit.ly/install-solr"
 Invoke-WebRequest -Uri $ScriptURL -OutFile "$workingDirectory\solr.ps1"
 
+# Invoke Solr installation with parameters
 .\solr.ps1 -SolrVersion "6.6.2" -SolrHost "solr.local" -SolrPort "8983" -SSL $true -Verbose
 ```
 
